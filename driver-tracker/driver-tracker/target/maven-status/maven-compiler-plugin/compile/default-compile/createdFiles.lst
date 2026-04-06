@@ -1,0 +1,8 @@
+com\drivertracker\config\KafkaConfig.class
+com\drivertracker\controller\DriverController.class
+com\drivertracker\producer\DriverLocationProducer.class
+com\drivertracker\config\WebSocketConfig.class
+com\drivertracker\service\DriverLocationService.class
+com\drivertracker\consumer\DriverLocationConsumer.class
+com\drivertracker\model\DriverLocation.class
+com\drivertracker\DriverTrackerApplication.class
